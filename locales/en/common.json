@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products"
+  },
+  "home": {
+    "title": "Welcome, {{name}}!",
+    "description": "This is a demonstration of i18next internationalization with Next.js.",
+    "linkText": "Go to <1>products</1>",
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} items"
+  },
+  "products": {
+    "title": "Product Catalog",
+    "count_one": "Found {{count}} product",
+    "count_other": "Found {{count}} products",
+    "viewProduct": "View",
+    "currency": "$"
+  },
+  "product": {
+    "price": "Price: ${{price}}",
+    "addToCart": "Add to Cart",
+    "inStock_one": "{{count}} item left",
+    "inStock_other": "{{count}} items left",
+    "description": "Detailed description of <1>{{name}}</1>.",
+    "back": "← Back to products"
+  },
+  "lang": {
+    "switch": "Русский"
+  }
+}

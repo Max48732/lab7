@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Главная",
+    "products": "Товары"
+  },
+  "home": {
+    "title": "Добро пожаловать, {{name}}!",
+    "description": "Это демонстрация интернационализации на базе i18next и Next.js.",
+    "linkText": "Перейти к <1>товарам</1>",
+    "itemCount_one": "{{count}} товар",
+    "itemCount_few": "{{count}} товара",
+    "itemCount_many": "{{count}} товаров",
+    "itemCount_other": "{{count}} товара"
+  },
+  "products": {
+    "title": "Каталог товаров",
+    "count_one": "Найден {{count}} товар",
+    "count_few": "Найдено {{count}} товара",
+    "count_many": "Найдено {{count}} товаров",
+    "count_other": "Найдено {{count}} товара",
+    "viewProduct": "Смотреть",
+    "currency": "₽"
+  },
+  "product": {
+    "price": "Цена: {{price}} ₽",
+    "addToCart": "В корзину",
+    "inStock_one": "Остался {{count}} товар",
+    "inStock_few": "Осталось {{count}} товара",
+    "inStock_many": "Осталось {{count}} товаров",
+    "inStock_other": "Осталось {{count}} товара",
+    "description": "Подробное описание товара <1>{{name}}</1>.",
+    "back": "← Назад к товарам"
+  },
+  "lang": {
+    "switch": "English"
+  }
+}
